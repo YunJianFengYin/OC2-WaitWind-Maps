@@ -1,0 +1,12 @@
+type = "map"
+
+[[map_sources]]
+id = "waitwind-maps"
+mode = "release-tags"
+provider = "github"
+username = "YunJianFengYin"
+repository = "OC2-WaitWind-Maps"
+
+[map_sources.nickname_i18n]
+zh-CN = "等风来的地图源"
+en = "WaitWind Maps"
