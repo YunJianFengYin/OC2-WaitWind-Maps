@@ -3,7 +3,7 @@ type = "map"
 [[map_sources]]
 id = "waitwind-maps"
 mode = "release-tags"
-provider = "github"
+provider = "gitcode"
 username = "YunJianFengYin"
 repository = "OC2-WaitWind-Maps"
 
